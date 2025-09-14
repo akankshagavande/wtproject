@@ -16,7 +16,7 @@ const Navbar = () => {
     <nav className="navbar navbar-expand-lg navbar-light bg-primary">
       <div className="container">
         <Link className="navbar-brand text-white fw-bold" to="/">
-          HealthCare Portal
+          Tejas Clinical Laboratory 
         </Link>
         <button
           className="navbar-toggler"
